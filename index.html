@@ -531,6 +531,10 @@ dialog:not([open]){display:none}
 .to-top{display:inline-flex;align-items:center;gap:8px;color:rgba(255,255,255,.75);text-decoration:none;font-weight:700}
 .to-top svg{width:16px;height:16px}
 .to-top:hover{color:var(--gold-300)}
+.f-credit{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 10px;padding:0 0 28px;font-size:13px;color:rgba(255,255,255,.62)}
+.f-credit a{color:var(--gold-400);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:24px}
+.f-credit a:hover{color:var(--gold-300)}
+.f-credit a:focus-visible{outline:2px solid var(--gold-400);outline-offset:3px;border-radius:4px}
 
 /* ============ Floating actions ============ */
 .fab-wa{position:fixed;right:28px;bottom:100px;z-index:95;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#1FA855;color:#fff;box-shadow:0 12px 28px -8px rgba(31,168,85,.65);transition:transform .2s var(--ease),opacity .2s}
@@ -1317,6 +1321,7 @@ html.js .reveal.in{opacity:1;transform:none}
       <a class="f-privacy" href="/privacy">Privacy notice</a>
       <a class="to-top" href="#top">Back to top<svg aria-hidden="true" focusable="false"><use href="#i-arrowUp"/></svg></a>
     </div>
+    <p class="f-credit"><span>Made by <strong>TechnoMology</strong></span><span aria-hidden="true">·</span><a href="https://technomology.com" target="_blank" rel="noopener">Make it yours</a></p>
   </div>
 </footer>
 
